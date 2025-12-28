@@ -41,6 +41,23 @@ LAYOUT(
 )
 };
 
+#ifdef CHORDAL_HOLD
+const char chordal_hold_layout[MATRIX_ROWS][MATRIX_COLS] PROGMEM = {
+    // Left half (rows 0-4)
+    {'L', 'L', 'L', 'L', 'L', 'L'},
+    {'L', 'L', 'L', 'L', 'L', 'L'},
+    {'L', 'L', 'L', 'L', 'L', 'L'},
+    {'L', 'L', 'L', 'L', 'L', 'L'},
+    {'L', 'L', 'L', 'L', 'L', 'L'},
+    // Right half (rows 5-9)
+    {'R', 'R', 'R', 'R', 'R', 'R'},
+    {'R', 'R', 'R', 'R', 'R', 'R'},
+    {'R', 'R', 'R', 'R', 'R', 'R'},
+    {'R', 'R', 'R', 'R', 'R', 'R'},
+    {'R', 'R', 'R', 'R', 'R', 'R'},
+};
+#endif
+
 #if defined(ENCODER_MAP_ENABLE)
 const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
     { ENCODER_CCW_CW(KC_VOLD, KC_VOLU), ENCODER_CCW_CW(KC_MPRV, KC_MNXT) },
